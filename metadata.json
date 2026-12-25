@@ -1,0 +1,6 @@
+{
+  "name": "LUPUS — La maledizione del villaggio",
+  "description": "Gioco multiplayer in italiano ispirato a Lupus in Tabula per TV e smartphone, senza moderatore umano.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
